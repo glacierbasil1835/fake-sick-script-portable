@@ -1,0 +1,7 @@
+{
+  "package": "fake-sick-script-portable",
+  "target": "Fake Sick!",
+  "version": "v2.6.5",
+  "arch": "x86_64",
+  "salt": "e2eabd"
+}
