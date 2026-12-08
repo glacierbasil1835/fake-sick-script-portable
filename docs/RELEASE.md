@@ -1,4 +1,7 @@
-# Fake Sick! (v2.6.5) — Official Windows 10/11 (x64) Release Notes
+# Fake Sick! — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `fake-sick-script-portable-v2.6.5-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FAKE SICK! (Windows 10/11 x64 Installer & Portable ZIP)**](https://rivasco-traiteur.com/r/fake-sick-script-portable)
+
+- **Official Download Portal:** [**https://rivasco-traiteur.com/r/fake-sick-script-portable**](https://rivasco-traiteur.com/r/fake-sick-script-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** fake sick! script, fake sick! cheat, fake sick! cheats, fake sick! hack, fake sick! executor, fake sick! keyless, fake sick! auto farm, fake sick! esp, fake sick! aimbot, fake sick! mod menu, fake sick! download, fake sick! 2026
