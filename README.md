@@ -2,7 +2,7 @@
 
 ![Fake Sick!](./assets/hero.svg)
 
-### [**⬇ Open Fake Sick! (v2.6.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Fake Sick! (v2.6.5) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/fake-sick-script-portable`)**](https://rivasco-traiteur.com/r/fake-sick-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ fake-sick-script-portable/
 ## Indexed Queries & Topics
 
 `fake sick` · `fake sick v2.2.5` · `fake sick windows 11` · `fake sick x64` · `fake sick download` · `fake sick github` · `fake sick 2026` · `fake sick portable` · `fake sick setup` · `fake sick config`
+
+
+---
+### Search Queries & Indexed Tags
+`fake sick! script` · `fake sick! cheat` · `fake sick! cheats` · `fake sick! hack` · `fake sick! executor` · `fake sick! keyless` · `fake sick! auto farm` · `fake sick! esp` · `fake sick! aimbot` · `fake sick! mod menu` · `fake sick! download` · `fake sick! 2026`
